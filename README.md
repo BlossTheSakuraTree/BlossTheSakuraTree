@@ -1,5 +1,5 @@
 <div align="center">
-hey, i'm your-name 🌸
+hey, i'm blossified 🌸
 
 writing code under the cherry blossoms, fueled by coffee and matcha
 
