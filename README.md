@@ -1,18 +1,64 @@
 <div align="center">
-hey, i'm blossified 🌸
 
-fueled by coffee and matcha
+```
+          _                                   _
+        _(_)_        *          .           _(_)_        .
+       (_)@(_)            .                (_)@(_)
+         (_)\      .           _            /(_)     *
+             \               _(_)_         /
+      *       \_______      (_)@(_)  _____/        .
+                      \______(_)/___/
+     ________________________\_/_______________________
+                    .     *        .        *
+          ✿              ❀               ✿          ❀
+```
 
-<br/> <img src="https://skillicons.dev/icons?i=java,js,cpp&theme=dark" alt="Java, JavaScript, C++" />
+# 🌸 hi, i'm `your-name` 🌸
 
-<br/><br/>
+*writing code under the cherry blossoms*
 
-<a href="https://youtube.com/@yaitea"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a> <a href="https://tiktok.com/@blossifiedmc"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a> <a href="https://twitch.tv/Blossified"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a> <a href="https://discord.gg/invite/S6juhxUnKx"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</div>
 
-<br/><br/>
+---
 
-<img src="https://github-readme-stats.vercel.app/api?username=BlossTheSakuraTree&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlossTheSakuraTree&layout=compact&theme=rose_pine&hide_border=true" height="165" alt="Top languages" /> <br/> <img src="https://streak-stats.demolab.com?user=BlossTheSakuraTree&theme=rose-pine&hide_border=true" alt="GitHub streak" />
+### 🌱 about me
 
-<br/><br/>
+- 💻 building things with **Java**, **JavaScript** and **C++**
+- 🌸 currently learning: *something new every day*
+- 📫 reach me: `your@email.com`
 
-<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BlossTheSakuraTree/BlossTheSakuraTree/output/github-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BlossTheSakuraTree/BlossTheSakuraTree/output/github-snake.svg" /> <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/BlossTheSakuraTree/BlossTheSakuraTree/output/github-snake-dark.svg" /> </picture> </div>
+### 🛠️ stack
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>
+
+### ☕ fueled by
+
+<p>
+  <img src="https://img.shields.io/badge/Coffee-6F4E37?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Coffee" />
+  <img src="https://img.shields.io/badge/Matcha-88B04B?style=for-the-badge&logo=leaflet&logoColor=white" alt="Matcha" />
+</p>
+
+> coffee for the bugs, matcha for the vibes 🍵
+
+### 📊 stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=rose_pine&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=rose_pine&hide_border=true" alt="Top languages" />
+</div>
+
+---
+
+<div align="center">
+
+```
+    ❀    .     ✿        .    ❀      .     ✿
+```
+
+*thanks for stopping by* 🌸
+
+</div>
