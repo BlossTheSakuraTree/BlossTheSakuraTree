@@ -1,7 +1,7 @@
 <div align="center">
 hey, i'm blossified 🌸
 
-writing code under the cherry blossoms, fueled by coffee and matcha
+fueled by coffee and matcha
 
 <br/> <img src="https://skillicons.dev/icons?i=java,js,cpp&theme=dark" alt="Java, JavaScript, C++" />
 
